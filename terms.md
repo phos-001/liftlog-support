@@ -108,4 +108,4 @@ permalink: /terms/
 
 </section>
 
-<p class="updated">制定日：2026年12月13日</p>
+<p class="updated">制定日：2026年12月14日</p>
