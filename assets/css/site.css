@@ -91,12 +91,14 @@ a { color: var(--brand); }
 }
 
 /* タブが3つになり、幅の狭いiPhoneでは「プライバシーポリシー」が2行に折り返すため、
-   ほかのタブの1行の文字も上下の中央にそろえる */
+   ほかのタブの1行の文字も上下の中央にそろえる。
+   折り返すときは「プライバシー」「ポリシー」の切れ目で折り返し、最後の1文字だけが次の行に送られないようにする */
 .tab {
   flex: 1;
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-wrap: wrap;
   padding: 9px 8px;
   border-radius: 9px;
   color: var(--text-secondary);
@@ -588,3 +590,6 @@ a { color: var(--brand); }
 
 /* 締めの一文は、行の終わりに数文字だけが残らないよう、行の長さをそろえて折り返す */
 .closing-title { text-wrap: balance; }
+
+/* 中で折り返さず、まとまりのまま次の行へ送る */
+.nowrap { white-space: nowrap; }

@@ -33,7 +33,7 @@
     {% unless is_home %}
     <nav class="tabs" aria-label="ページ">
       {% if page.url == '/support/' %}<span class="tab is-current" aria-current="page">サポート</span>{% else %}<a class="tab" href="{{ '/support/' | relative_url }}">サポート</a>{% endif %}
-      {% if page.url == '/privacy/' %}<span class="tab is-current" aria-current="page">プライバシーポリシー</span>{% else %}<a class="tab" href="{{ '/privacy/' | relative_url }}">プライバシーポリシー</a>{% endif %}
+      {% if page.url == '/privacy/' %}<span class="tab is-current" aria-current="page"><span class="nowrap">プライバシー</span><span class="nowrap">ポリシー</span></span>{% else %}<a class="tab" href="{{ '/privacy/' | relative_url }}"><span class="nowrap">プライバシー</span><span class="nowrap">ポリシー</span></a>{% endif %}
       {% if page.url == '/terms/' %}<span class="tab is-current" aria-current="page">利用規約</span>{% else %}<a class="tab" href="{{ '/terms/' | relative_url }}">利用規約</a>{% endif %}
     </nav>
     {% endunless %}
